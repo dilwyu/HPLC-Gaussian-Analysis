@@ -1,0 +1,4 @@
+sample_id,mu_center,sigma_width,height_A,R2,area_analytical,area_quad,estimated_conc,recovery_pct,inference
+Sample_01,2.8014,0.2493,30.1475,0.9986,18.8414,18.8414,14.9932,99.95,PASS
+Sample_02,2.8212,0.2367,23.1668,0.9979,13.7478,13.7478,10.9182,72.79,LOW
+Sample_03,2.7798,0.2605,35.8112,0.9982,23.3859,23.3859,18.6288,124.19,HIGH
